@@ -1,11 +1,12 @@
-<<<<<<< HEAD
 # Sports Court Reservation Management System
-kelas: ti cn 23
-nama anggota
-1.ahmad faiz aryoseno
-2.ahmad humaezi firmansyah
-3.muhammad ibra aidil akbar
-4.Rafi mahesa adyaksa
+## team
+- kelas: ti cn 23
+- nama anggota: 
+- 1.ahmad faiz aryoseno
+- 2.ahmad humaezi firmansyah
+- 3.muhammad ibra aidil akbar
+- 4.Rafi mahesa adyaksa
+
 PHP Native + MySQL (PDO) + Vanilla JS/CSS admin dashboard for managing court reservations.
 
 ## Setup (XAMPP)
@@ -74,6 +75,3 @@ SC_Sewa-GOR/
 | Email | Password | Role |
 |---|---|---|
 | admin@court.com | admin123 | admin |
-=======
-testing upload
->>>>>>> 9519abad87d735cfef17809d902cde6c6ca9cb55
