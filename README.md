@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sports Court Reservation Management System
 kelas: ti cn 23
 nama anggota
@@ -73,3 +74,6 @@ SC_Sewa-GOR/
 | Email | Password | Role |
 |---|---|---|
 | admin@court.com | admin123 | admin |
+=======
+testing upload
+>>>>>>> 9519abad87d735cfef17809d902cde6c6ca9cb55
